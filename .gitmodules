@@ -2,9 +2,6 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
-[submodule "bcRP"]
-	path = bcRP
-	url = https://github.com/juliocollazos64/bcrp
 [submodule "cookie"]
 	path = cookie
 	url = https://github.com/juliocollazos64/cookie
